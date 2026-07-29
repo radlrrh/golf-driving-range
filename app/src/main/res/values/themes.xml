@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.GolfRangeBooking" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary_container</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="colorPrimaryContainer">@color/primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/on_primary_container</item>
+
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorOnSecondary">@color/on_secondary</item>
+        <item name="colorSecondaryContainer">@color/secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/on_secondary_container</item>
+
+        <item name="colorTertiary">@color/tertiary</item>
+        <item name="colorOnTertiary">@color/on_tertiary</item>
+
+        <item name="colorError">@color/error</item>
+        <item name="colorOnError">@color/on_error</item>
+        <item name="colorErrorContainer">@color/error_container</item>
+        <item name="colorOnErrorContainer">@color/on_error_container</item>
+
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorOnBackground">@color/on_background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/on_surface</item>
+        <item name="colorSurfaceVariant">@color/surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/on_surface_variant</item>
+        <item name="colorSurfaceContainerLowest">@color/surface_container_lowest</item>
+        <item name="colorSurfaceContainerLow">@color/surface_container_low</item>
+        <item name="colorSurfaceContainer">@color/surface_container</item>
+        <item name="colorSurfaceContainerHigh">@color/surface_container_high</item>
+        <item name="colorSurfaceContainerHighest">@color/surface_container_highest</item>
+
+        <item name="colorOutline">@color/outline</item>
+        <item name="colorOutlineVariant">@color/outline_variant</item>
+
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:navigationBarColor">@color/surface_container_lowest</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">true</item>
+
+        <!-- Typography & shape overrides -->
+        <item name="textAppearanceHeadlineLarge">@style/TextAppearance.Golf.HeadlineLarge</item>
+        <item name="textAppearanceHeadlineSmall">@style/TextAppearance.Golf.HeadlineSmall</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.Golf.TitleLarge</item>
+        <item name="shapeAppearanceCornerSmall">@style/ShapeAppearance.Golf.SmallComponent</item>
+        <item name="shapeAppearanceCornerMedium">@style/ShapeAppearance.Golf.MediumComponent</item>
+        <item name="shapeAppearanceCornerLarge">@style/ShapeAppearance.Golf.LargeComponent</item>
+
+        <item name="materialButtonStyle">@style/Widget.Golf.Button</item>
+        <item name="bottomNavigationStyle">@style/Widget.Golf.BottomNavigation</item>
+    </style>
+
+    <!-- Splash theme: full-bleed branded background -->
+    <style name="Theme.GolfRangeBooking.Splash" parent="Theme.GolfRangeBooking">
+        <item name="android:statusBarColor">@color/primary</item>
+        <item name="android:navigationBarColor">@color/primary</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">false</item>
+    </style>
+
+    <!-- Bottom sheet theme -->
+    <style name="Theme.Golf.BottomSheet" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.Golf.BottomSheet</item>
+    </style>
+
+    <style name="Widget.Golf.BottomSheet" parent="Widget.Material3.BottomSheet">
+        <item name="shapeAppearance">@style/ShapeAppearance.Golf.LargeComponent</item>
+        <item name="backgroundTint">@color/surface_container_lowest</item>
+    </style>
+</resources>

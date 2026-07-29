@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/dashboardFragment"
+        android:icon="@drawable/ic_home"
+        android:title="@string/nav_home" />
+    <item
+        android:id="@+id/lapanganFragment"
+        android:icon="@drawable/ic_golf"
+        android:title="@string/nav_lapangan" />
+    <item
+        android:id="@+id/riwayatFragment"
+        android:icon="@drawable/ic_calendar_month"
+        android:title="@string/nav_booking" />
+    <item
+        android:id="@+id/profileFragment"
+        android:icon="@drawable/ic_person"
+        android:title="@string/nav_profil" />
+</menu>

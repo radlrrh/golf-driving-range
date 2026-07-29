@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_main"
+    app:startDestination="@id/dashboardFragment">
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.elitefairway.golf.ui.dashboard.DashboardFragment"
+        android:label="@string/nav_home"
+        tools:layout="@layout/fragment_dashboard">
+        <action
+            android:id="@+id/action_dashboard_to_lapangan"
+            app:destination="@id/lapanganFragment" />
+        <action
+            android:id="@+id/action_dashboard_to_riwayat"
+            app:destination="@id/riwayatFragment" />
+        <action
+            android:id="@+id/action_dashboard_to_profile"
+            app:destination="@id/profileFragment" />
+        <action
+            android:id="@+id/action_dashboard_to_detail"
+            app:destination="@id/detailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/lapanganFragment"
+        android:name="com.elitefairway.golf.ui.lapangan.LapanganFragment"
+        android:label="@string/daftar_lapangan"
+        tools:layout="@layout/fragment_lapangan">
+        <action
+            android:id="@+id/action_lapangan_to_detail"
+            app:destination="@id/detailFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/detailFragment"
+        android:name="com.elitefairway.golf.ui.detail.DetailFragment"
+        android:label="@string/detail"
+        tools:layout="@layout/fragment_detail">
+        <argument
+            android:name="courseId"
+            app:argType="long" />
+        <action
+            android:id="@+id/action_detail_to_booking"
+            app:destination="@id/bookingFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/bookingFragment"
+        android:name="com.elitefairway.golf.ui.booking.BookingFragment"
+        android:label="@string/booking"
+        tools:layout="@layout/fragment_booking">
+        <argument
+            android:name="courseId"
+            app:argType="long" />
+        <action
+            android:id="@+id/action_booking_to_riwayat"
+            app:destination="@id/riwayatFragment"
+            app:popUpTo="@id/dashboardFragment"
+            app:popUpToInclusive="false" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/riwayatFragment"
+        android:name="com.elitefairway.golf.ui.riwayat.RiwayatFragment"
+        android:label="@string/riwayat_booking"
+        tools:layout="@layout/fragment_riwayat">
+        <action
+            android:id="@+id/action_riwayat_to_detail"
+            app:destination="@id/detailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.elitefairway.golf.ui.profile.ProfileFragment"
+        android:label="@string/profile"
+        tools:layout="@layout/fragment_profile">
+        <action
+            android:id="@+id/action_profile_to_riwayat"
+            app:destination="@id/riwayatFragment" />
+    </fragment>
+</navigation>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Night variant keeps the same brand identity; system honours the day palette
+         as the design language is intentionally light/premium. -->
+    <style name="Theme.GolfRangeBooking" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary_container</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="colorPrimaryContainer">@color/primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/on_primary_container</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSecondaryContainer">@color/secondary_container</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/on_surface</item>
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="materialButtonStyle">@style/Widget.Golf.Button</item>
+        <item name="bottomNavigationStyle">@style/Widget.Golf.BottomNavigation</item>
+    </style>
+    <style name="Theme.GolfRangeBooking.Splash" parent="Theme.GolfRangeBooking">
+        <item name="android:statusBarColor">@color/primary</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

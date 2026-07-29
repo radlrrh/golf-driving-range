@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GolfRangeBooking</string>
+    <string name="app_tagline">Book Your Perfect Golf Session</string>
+    <string name="loading_experience">Loading Experience</string>
+
+    <!-- Auth -->
+    <string name="welcome_back">Welcome Back</string>
+    <string name="sign_in_subtitle">Sign in to book your next session</string>
+    <string name="create_account">Create Account</string>
+    <string name="register_subtitle">Join our exclusive golf community.</string>
+    <string name="full_name">Full Name</string>
+    <string name="email_address">Email Address</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="or">or</string>
+    <string name="no_account_prompt">Don\'t have an account?</string>
+    <string name="register_here">Register here</string>
+    <string name="have_account_prompt">Already have an account?</string>
+    <string name="log_in">Log in</string>
+
+    <!-- Validation -->
+    <string name="error_name_required">Please enter your full name</string>
+    <string name="error_email_required">Email is required</string>
+    <string name="error_email_invalid">Enter a valid email address</string>
+    <string name="error_password_required">Password is required</string>
+    <string name="error_password_short">Password must be at least 6 characters</string>
+    <string name="error_password_mismatch">Passwords do not match</string>
+    <string name="error_invalid_credentials">Invalid email or password</string>
+    <string name="error_email_taken">An account with this email already exists</string>
+    <string name="success_registered">Account created. Welcome aboard!</string>
+
+    <!-- Dashboard -->
+    <string name="good_morning">Good Morning,</string>
+    <string name="exclusive_offer">Exclusive Offer</string>
+    <string name="weekend_vip">Weekend VIP Experience</string>
+    <string name="book_now">Book Now</string>
+    <string name="overview">Overview</string>
+    <string name="total_lapangan">Total Lapangan</string>
+    <string name="total_booking">Total Booking</string>
+    <string name="total_revenue">Total Pendapatan</string>
+    <string name="next_tee_time">Next Tee Time</string>
+    <string name="no_upcoming_booking">No upcoming sessions. Book your next tee time!</string>
+
+    <!-- Lapangan -->
+    <string name="daftar_lapangan">Daftar Lapangan</string>
+    <string name="lapangan_subtitle">Temukan driving range terbaik untuk sesi latihan Anda.</string>
+    <string name="search_hint">Search ranges, location…</string>
+    <string name="available">Tersedia</string>
+    <string name="full">Penuh</string>
+    <string name="detail">Detail</string>
+    <string name="per_hour_idr">Rp %1$s / Jam</string>
+    <string name="filter">Filter</string>
+    <string name="filter_title">Filter Lapangan</string>
+    <string name="filter_availability">Availability</string>
+    <string name="filter_all">All</string>
+    <string name="filter_sort">Sort by</string>
+    <string name="sort_rating">Rating</string>
+    <string name="sort_price_low">Price: Low to High</string>
+    <string name="sort_price_high">Price: High to Low</string>
+    <string name="apply">Apply</string>
+    <string name="reset">Reset</string>
+    <string name="empty_lapangan">No ranges match your search.</string>
+
+    <!-- Detail -->
+    <string name="facilities">Fasilitas</string>
+    <string name="available_bays_today">Available Bays Today</string>
+    <string name="starting_from">Starting from</string>
+    <string name="booked">Booked</string>
+
+    <!-- Booking -->
+    <string name="booking">Booking</string>
+    <string name="select_date">Select Date</string>
+    <string name="duration">Duration</string>
+    <string name="available_times">Available Times</string>
+    <string name="booking_summary">Booking Summary</string>
+    <string name="date_and_time">Date &amp; Time</string>
+    <string name="total_price">Total Price</string>
+    <string name="confirm_booking">Konfirmasi Booking</string>
+    <string name="booking_success">Booking confirmed!</string>
+    <string name="select_time_prompt">Please select a time slot</string>
+    <string name="error_slot_taken">This slot was just booked by someone else. Please choose another time.</string>
+    <string name="duration_hours">%1$d Hours</string>
+    <string name="duration_hour">%1$d Hour</string>
+
+    <!-- Riwayat -->
+    <string name="riwayat_booking">Riwayat Booking</string>
+    <string name="tab_all">All</string>
+    <string name="tab_confirmed">Confirmed</string>
+    <string name="tab_pending">Pending</string>
+    <string name="tab_completed">Completed</string>
+    <string name="view_details">View Details</string>
+    <string name="book_again">Book Again</string>
+    <string name="refunded">Refunded</string>
+    <string name="status_cancelled_label">Cancelled</string>
+    <string name="empty_history">You have no bookings here yet.</string>
+    <string name="cancel_booking">Cancel Booking</string>
+    <string name="cancel_booking_confirm">Are you sure you want to cancel this booking?</string>
+    <string name="booking_cancelled">Booking cancelled</string>
+    <string name="keep">Keep</string>
+
+    <!-- Profile -->
+    <string name="profile">Profil</string>
+    <string name="gold_member">Gold Member</string>
+    <string name="edit_profile">Edit Profil</string>
+    <string name="profile_updated">Profile updated</string>
+    <string name="help">Bantuan</string>
+    <string name="about_app">Tentang Aplikasi</string>
+    <string name="logout">Logout</string>
+    <string name="logout_confirm">Are you sure you want to log out?</string>
+    <string name="about_message">GolfRangeBooking — Elite Fairway\nVersion 1.0.0\n\nBook premium driving range sessions with ease.</string>
+
+    <!-- Bottom nav -->
+    <string name="nav_home">Home</string>
+    <string name="nav_lapangan">Lapangan</string>
+    <string name="nav_booking">Booking</string>
+    <string name="nav_profil">Profil</string>
+
+    <!-- Generic -->
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="back">Back</string>
+    <string name="notifications">Notifications</string>
+    <string name="cd_logo">App logo</string>
+    <string name="cd_avatar">Profile picture</string>
+    <string name="cd_course_image">Course image</string>
+    <string name="cd_toggle_password">Toggle password visibility</string>
+    <string name="rating_format">%1$.1f</string>
+    <string name="reviews_format">%1$.1f (%2$d reviews)</string>
+</resources>
